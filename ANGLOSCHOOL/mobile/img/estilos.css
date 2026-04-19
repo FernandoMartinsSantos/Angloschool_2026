@@ -1,0 +1,2467 @@
+/*Estilos Globais*/
+
+html, body {
+height: 100%;
+background-color:#FFF;
+}
+
+* html #geral {height: 100%;}
+
+body {
+background-color:#FFF;
+}
+#cabecalho {
+	width:100%;
+	height: 125px;
+	background-image: url(img/topo.jpg);
+	background-repeat: repeat-x;
+}
+#rodape {
+	position: relative;
+	bottom: 0;
+	height: 220px;
+	line-height: 35px;
+	text-align: center;
+	width: 100%;
+	background-repeat: repeat-x;
+	background-image: url(img/rodape.jpg);
+	margin-top: 20px;
+	float: left;
+}
+#geral #conteudo #rodape #rodapeInfo {
+	float: none;
+	height: 175px;
+	width: 900px;
+	margin-right: auto;
+	margin-left: auto;
+	margin-top: 5px;
+	color: #000;
+	padding-top: 20px;
+	font-weight: normal;
+	text-decoration: none;
+}
+
+/* fim */
+
+#box #topo {
+	float: left;
+	height: 120px;
+	width: 900px;
+}
+#box {
+	float: none;
+	height: auto;
+	width: 900px;
+	margin-right: auto;
+	margin-left: auto;
+}
+#box #conteudo {
+	float: left;
+	height: 500px;
+	width: 900px;
+}
+#box #rodape {
+	float: left;
+	height: 200px;
+	width: 900px;
+}
+
+#tudo {
+width: 790px;
+margin: 0 auto;
+text-align: left;
+position: relative;
+min-height: 100%;
+background-color: #FFF;
+}
+
+/*Topo com Menus*/
+#geral {}
+#geral #conteudo {
+	margin-top:-50px;
+	height: auto;
+	color: #999;
+	padding-top: 2px;
+	padding-right: 2px;
+	padding-bottom: 2px;
+	padding-left: 2px;
+	
+}
+#geral #cabecalho #topo {
+	float: none;
+	height: 120px;
+	width: 900px;
+	margin-left: auto;
+	margin-right: auto;
+}
+#geral #cabecalho #topo #menu1 {
+	float: left;
+	height: 50px;
+	width: 360px;
+	margin-top: 70px;
+}
+#geral #cabecalho #topo #logo {
+	float: left;
+	height: 165px;
+	width: 165px;
+}
+#geral #cabecalho #topo #menu2 {
+	height: 80px;
+	width: 360px;
+	margin-top: 70px;
+	float: left;
+}
+#geral #cabecalho #topo #menu1 ul {
+	list-style-type: none;
+	text-align: center;
+	vertical-align: middle;
+}
+#geral #cabecalho #topo #menu1 ul li {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	color: #000;
+	text-decoration: none;
+	float: left;
+	padding-right: 10px;
+	padding-left: 15px;
+}
+#geral #cabecalho #topo #menu2 ul {
+	list-style-type: none;
+	text-align: center;
+	vertical-align: middle;
+	padding-left: 25px;
+}
+#geral #cabecalho #topo #menu2 ul li {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	color: #000;
+	text-decoration: none;
+	float: left;
+	padding-left: 20px;
+	padding-right: 0px;
+}
+
+#geral #cabecalho #topo #menu1 ul li a:link {color: #000; border:dotted #000 2px;}
+#geral #cabecalho #topo #menu1 ul li a:hover {color: #000; border:dotted #000 2px;}
+#geral #cabecalho #topo #menu1 ul li a:visited {color: #000; border:dotted #000 2px;}
+#geral #cabecalho #topo #menu1 ul li a:active {
+	color: #000;
+	border:dotted #000 2px;
+}
+
+
+
+#geral #cabecalho #topo #menu2 ul li a:link {color: #000; border:dotted #000 2px;}
+#geral #cabecalho #topo #menu2 ul li a:hover {color: #000; border:dotted #000 2px;}
+#geral #cabecalho #topo #menu2 ul li a:visited {color: #000; border:dotted #000 2px;}
+#geral #cabecalho #topo #menu2 ul li a:active {color: #000; border:dotted #000 2px;}
+
+/*fim*/
+
+/*Corpo da home*/
+
+#geral #conteudo #boxInterno {
+	float: none;
+	height: 1920px;
+	width: 900px;
+	margin-right: auto;
+	margin-left: auto;
+	margin-top: 100px;
+	padding-bottom: 55px;
+	margin-bottom: 35px;
+}
+
+#geral #conteudo #boxInterno #destaque {
+	float: left;
+	height: 60px;
+	width: 900px;
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo {
+	float: left;
+	height: auto;
+	width: 100%;
+	padding-bottom: 35px;
+	margin-top: 5px;
+	margin-bottom: auto;
+}
+#geral #conteudo #boxInterno #destaquePromocao {
+	float: left;
+	height: auto;
+	width: 900px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box {
+	float: left;
+	height: 240px;
+	width: 250px;
+	margin-left: 50px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box1 {
+	float: left;
+	width: 250px;
+	height: 240px;
+	background-image: url(img/Winbg.png);
+	
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box2 {
+	float: left;
+	height: 240px;
+	width: 250px;
+	margin-right: 75px;
+	margin-left: 75px;
+
+
+	background-image: url(img/hardbg.png)
+.jpg);
+	padding-left: 0px;
+	background-image: url(img/windows_grande.jpg);
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box3 {
+	float: left;
+	height: 240px;
+	width: 250px;
+	background-image: url(img/hardbg.jpg);
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 {
+	float: left;
+	height: 166px;
+	width: 900px;
+	margin-bottom: auto;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox1 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/bgingles2.jpg);
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox2 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	margin-right: 75px;
+	margin-left: 75px;
+	background-image: url(img/spain.jpg);
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox3 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/anbima.jpg);
+}
+
+/*fim*/
+
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox4 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/spain21.jpg);
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox5 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	margin-right: 75px;
+	margin-left: 75px;
+	background-image: url(img/Cadbg.jpg);
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox6 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/webDesignbg.jpg);
+}
+a img {
+	border : 0;
+	padding-top: 10px;
+	padding-left: 230px;
+}
+div.wrap {
+width : 900px;
+margin : 0 auto;
+text-align : left;
+}
+div#top div#nav {
+float : left;
+clear : both;
+width : 900px;
+height : 52px;
+margin : 22px 0 0;
+}
+div#top div#nav ul {
+float : left;
+width : 700px;
+height : 52px;
+list-style-type : none;
+}
+div#nav ul li {
+float : left;
+height : 52px;
+}
+div#nav ul li a {
+border : 0;
+height : 52px;
+display : block;
+line-height : 52px;
+text-indent : -9999px;
+}
+div#header {
+margin : -1px 0 0;
+}
+div#video-header {
+height : 683px;
+margin : -1px 0 0;
+}
+div#header div.wrap {
+height : 299px;
+background : url(images/header-bg.png) no-repeat 50% 0;
+}
+div#header div#slide-holder {
+	z-index : 40;
+	width : 912px;
+	height : 299px;
+	position : absolute;
+	border:solid #FFF 1px;
+	left: 6px;
+}
+div#header div#slide-holder div#slide-runner {
+	top : 9px;
+	left : 9px;
+	width : 900px;
+	height : 278px;
+	overflow : hidden;
+	position : absolute;
+	border:solid #00F 1px;
+}
+div#header div#slide-holder img {
+margin : 0;
+display : none;
+position : absolute;
+}
+div#header div#slide-holder div#slide-controls {
+left : 0;
+bottom : 228px;
+width : 900px;
+height : 46px;
+display : none;
+position : absolute;
+background : url(images/slide-bg.png) 0 0;
+}
+div#header div#slide-holder div#slide-controls p.text {
+float : left;
+color : #fff;
+display : inline;
+font-size : 10px;
+line-height : 16px;
+margin : 15px 0 0 20px;
+text-transform : uppercase;
+}
+div#header div#slide-holder div#slide-controls p#slide-nav {
+float : right;
+height : 24px;
+display : inline;
+margin : 11px 15px 0 0;
+}
+div#header div#slide-holder div#slide-controls p#slide-nav a {
+float : left;
+width : 24px;
+height : 24px;
+display : inline;
+font-size : 11px;
+margin : 0 5px 0 0;
+line-height : 24px;
+font-weight : bold;
+text-align : center;
+text-decoration : none;
+background-position : 0 0;
+background-repeat : no-repeat;
+}
+div#header div#slide-holder div#slide-controls p#slide-nav a.on {
+background-position : 0 -24px;
+}
+div#header div#slide-holder div#slide-controls p#slide-nav a {
+background-image : url(images/silde-nav.png);
+}
+div#nav ul li a {
+background : url(images/nav.png) no-repeat;
+}
+#geral #conteudo #boxInterno #navegação {
+	float: left;
+	height: 20px;
+	width: 900px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	font-weight: normal;
+	color: #FFF;
+	margin-bottom: 30px;
+}
+#geral #conteudo #boxInterno #titulo {
+	float: left;
+	height: 100px;
+	width: 315px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 100px;
+	font-weight: normal;
+	color: #4386C6;
+	border-right-width: 3px;
+	border-right-style: solid;
+	border-right-color: #FFF;
+	background-image: url(img/anglo-pag-profissionalizantes.png);
+}
+#geral #conteudo #boxInterno #desc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	font-weight: normal;
+	color: #4386C6;
+	height: 90px;
+	width: 420px;
+	float: left;
+	margin-top: 10px;
+	margin-left: 10px;
+}
+#geral #conteudo #boxInterno #student {
+	float: left;
+	height: 610px;
+	width: 300px;
+}
+#geral #conteudo #boxInterno #texto {
+	float: left;
+	height: auto;
+	width: 580px;
+	margin-left: 20px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	font-weight: normal;
+	color: #4386C6;
+}
+#geral #conteudo #boxInterno #conteudoAnglo {
+	float: left;
+	height: 610px;
+	width: 900px;
+	margin-top: 50px;
+}
+
+#geral #conteudo #boxInterno #destaqueCursos {
+	float: left;
+	height: 300px;
+	width: 900px;
+}
+#geral #conteudo #boxInterno #boxTopo {
+	float: left;
+	height: 100px;
+	width: 900px;
+	margin-bottom: 15px;
+	background-image: url(img/anglo-pag-profissionalizantes.png);
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox7 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/Cadbg.png);
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox8 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/admistracao.png);
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox9 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	margin-right: 75px;
+	margin-left: 75px;
+	background-image: url(img/financasbg.png);
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox10 {
+	background-image: url(img/anbima.png);
+	float: left;
+	height: 166px;
+	width: 250px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox11 {
+	background-image: url(img/Tesoubg.png);
+	float: left;
+	height: 166px;
+	width: 250px;
+}
+
+#geral #conteudo #boxInternoANGLO #tituloContato {
+	float: left;
+	height: 80px;
+	width: 800px;
+	margin-left: 50px;
+	border-left-width: 3px;
+	border-left-style: solid;
+	border-left-color: #4386C6;
+}
+#geral #conteudo #boxInternoANGLO #formulario {
+	float: left;
+	height: 1050px;
+	width: 900px;
+	margin-left: 80px;
+	margin-top: 30px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #4386C6;
+	margin-right: 50px;
+}
+#geral #conteudo #boxInternoANGLO #formulario #textoForm {
+	float: left;
+	height: 400px;
+	width: 370px;
+	border-right-width: 3px;
+	border-right-style: solid;
+	border-right-color: #FFF;
+	margin-right: 30px;
+}
+
+#geral #conteudo #boxInternoANGLO #formulario #form {
+	float: left;
+	width: 410px;
+	height: 350px;
+	margin-left: 20px;
+}
+#geral #conteudo #boxInternoANGLO #formulario #campos {
+	float: left;
+	height: 480px;
+	width: 400px;
+	margin-left: 20px;
+}
+#geral #conteudo #boxInternoANGLO #formulario #campos #form1 p #nome {
+	width: 250px;
+}
+#geral #conteudo #boxInternoANGLO #formulario #campos #form1 p #email {
+	width: 250px;
+	float: left;
+	height: 22px;
+}
+#geral #conteudo #boxInternoANGLO #formulario #campos #form1 p #msg {
+	width: 300px;
+}
+#geral #conteudo #boxInternoANGLO #formulario #campos #form1 p #enviar {
+	float: left;
+	margin-left: 300px;
+	width: 100px;
+	height: 30px;
+	margin-top: 10px;
+}
+#geral #conteudo #boxInternoANGLO #cursocredi {
+	float: left;
+	height: 600px;
+	width: 595px;
+	text-align: justify;
+	margin-right: 5px;
+}
+#geral #conteudo #boxInternoANGLO #conteudoProgra {
+	float: left;
+	height: 120px;
+	width: 590px;
+}
+#geral #conteudo #boxInternoANGLO #curso #loglo {
+	float: left;
+	height: 110px;
+	width: 102px;
+	margin-right: 15px;
+}
+#geral #conteudo #boxInternoANGLO #curso #ConteudoProgram {
+	float: left;
+	height: 200px;
+	width: 550px;
+	margin-top: 30px;
+	margin-bottom: 40px;
+	padding-left: 25px;
+}
+#geral #conteudo #boxInternoANGLO #curso #ConteudoProgramPublico {
+	float: left;
+	height: auto;
+	width: 550px;
+	margin-top: 30px;
+	margin-bottom: 10px;
+}
+#geral #conteudo #boxInternoANGLO #curso #Modulo {
+	float: left;
+	height: 400px;
+	width: 200px;
+	margin-bottom: 20px;
+	text-align: left;
+	margin-right: 30px;
+}
+#geral #conteudo #boxInternoANGLO #outrosCursos #boxCurso {
+	float: left;
+	height: auto;
+	width: 240px;
+	margin-left: 0px;
+	margin-bottom: 15px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	background-color: #FFF;
+}
+#geral #conteudo #boxInternoANGLO #outrosCursos #boxCurso #boxLogo {
+	float: left;
+	height: 100px;
+	width: 90px;
+}
+#geral #conteudo #boxInternoANGLO #outrosCursos #boxCurso #Boxtxt {
+	float: left;
+	height: 110px;
+	width: 175px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	margin-left: 10px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #menorBOX12 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	margin-right: 50px;
+	margin-left: 75px;
+	background-image: url(img/Cadbg.png);
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox13 {
+	background-image: url(img/Cadbg.png);
+	float: left;
+	height: 166px;
+	width: 250px;
+	margin-right: 75px;
+	margin-left: 75px;
+}
+#geral #conteudo #boxInternoANGLO #formulario #mapa {
+	float: left;
+	height: 450px;
+	width: 800px;
+	margin-right: 50px;
+	margin-left: 50px;
+	margin-top: 50px;
+}
+#geral #conteudo #boxInternoANGLO #formulario #mapa #mapaEscola {
+	float: left;
+	height: 80px;
+	width: 800px;
+	margin-bottom: 15px;
+	margin-top: 30px;
+}
+a:hover {
+color:  #FC0;
+}
+#geral #conteudo #boxInternoANGLO #conteudoAnglo #obrigado {
+	float: left;
+	height: 110px;
+	width: 450px;
+	border-right-width: 2px;
+	border-right-style: solid;
+}
+#geral #conteudo #boxInternoANGLO #conteudoAnglo #obrigadotxt {
+	float: left;
+	height: 110px;
+	width: 400px;
+	margin-left: 20px;
+}
+#geral #conteudo #boxInternoANGLO #conteudoAnglo #continua {
+	float: right;
+	height: 50px;
+	width: 430px;
+	margin-top: 100px;
+	background-color: #CFF;
+	margin-left: 20px;
+	padding-left: 50px;
+	margin-right: 150px;
+	margin-bottom: 250px;
+}
+#geral #conteudo #boxInternoANGLO #curso #matricula {
+	float: right;
+	height: 50px;
+	width: 595px;
+	background-color: #036;
+}
+
+#geral #conteudo #boxInternoANGLO #curso #word {
+	float: left;
+	height: 800px;
+	width: 300px;
+}
+#geral #conteudo #boxInternoANGLO #curso #Modulo1 {
+	float: left;
+	height: 400px;
+	width: 200px;
+}
+#geral #conteudo #boxInternoANGLO #curso #Moduloes {
+	float: left;
+	height: 200px;
+	width: 170px;
+	margin-right: 30px;
+}
+#geral #conteudo #boxInternoANGLO #curso #Moduloen {
+	float: left;
+	height: 400px;
+	width: 170px;
+	margin-right: 20px;
+	margin-bottom: 30px;
+}
+#geral #conteudo #boxInternoANGLO #curso #cpa {
+	width: 598px;
+	height: 60px;
+	float: left;
+	border: 1px dotted #FFF;
+	text-align: center;
+	margin-bottom: 15px;
+}
+#geral #conteudo #boxInternoang {
+	float: none;
+	width: 900px;
+	height: 1350px;
+	margin-right: auto;
+	margin-left: auto;
+	margin-top: 10px;
+}
+#geral #conteudo #boxInternoang #conteudoAnglo #texto {
+	width: 900px;
+	height: 260px;
+	text-align: center;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	background-image: url(img/historia2blue.jpg);
+	background-repeat: no-repeat;
+	text-decoration: none;
+	float: right;
+	margin-top: 20px;
+}
+#geral #conteudo #boxInternoang #conteudoAnglo {
+	float: left;
+	height: auto;
+	width: 900px;
+}
+#geral #conteudo #boxInternoang #conteudoAnglo #student {
+	float: right;
+	height: 481px;
+	width: 510px;
+}
+#geral #conteudo #boxInternoang #titulo {
+	float: left;
+	height: 150px;
+	width: 200px;
+}
+#geral #conteudo #boxInternoang #desc {
+	float: right;
+	height: 100px;
+	width: 600px;
+}
+#geral #conteudo #boxInternoang #conteudoAnglo #anglo {
+	float: left;
+	height: 480px;
+	width: 385px;
+}
+#geral #conteudo #boxInternoang #conteudoAnglo #anglo #anglotitulo {
+	float: left;
+	height: 100px;
+	width: 220px;
+	border-right-width: 2px;
+	border-right-style: solid;
+	border-right-color: #FFF;
+}
+#geral #conteudo #boxInternoang #conteudoAnglo #anglo #descricao {
+	float: left;
+	height: 480px;
+	width: 385px;
+	text-align: center;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	text-decoration: none;
+	background-image: url(Flash/historia1%20gif.gif);
+	margin-top: 2px;
+	font-weight: normal;
+}
+#geral #conteudo #boxInternotec {
+	float: none;
+	height: 800px;
+	width: 900px;
+	margin-right: auto;
+	margin-left: auto;
+}
+#geral #conteudo #boxInternotec {
+	width: 900px;
+	float: none;
+	height: 1250px;
+	margin-right: auto;
+	margin-left: auto;
+}
+#geral #conteudo #boxInternotec #boxTopo {
+	float: left;
+	height: 120px;
+	width: 900px;
+	margin-top: 5px;
+	margin-bottom: 5px;
+	background-color: #049AC0;
+	background-image: url(img/faixa-alfa.png);
+}
+#geral #conteudo #boxInternotec #boxTopo #titulo {
+	float: left;
+	height: 100px;
+	width: 352px;
+	font-size: 72px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	text-decoration: none;
+	color: #FFF;
+	background-image: url(img/anglo-pag-profissionalizantes.png);
+}
+#geral #conteudo #boxInternotec #boxTopo #desc {
+	float: left;
+	height: 120px;
+	width: 500px;
+	background-color: #049AC0;
+	margin-left: 10px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaque {
+	float: left;
+	height: 100px;
+	width: 900px;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox8 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/admistracao.jpg);
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox9 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	margin-left: 75px;
+	margin-right: 75px;
+	background-image: url(img/financasbg.png);
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox10 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/anbima.jpg);
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 {
+	float: left;
+	height: 166px;
+	width: 900px;
+	margin-bottom: 40px;
+	margin-top: 25px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox11 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/Tesoubg.png);
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox13 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/Cadbg.jpg);
+}
+#geral #conteudo #boxInternoANGLO #curso #office {
+	width: 590px;
+	float: left;
+	height: 1050px;
+}
+#geral #conteudo #boxInternoANGLO #curso #programas {
+	float: left;
+	height: 40px;
+	width: 470px;
+	margin-top: 20px;
+	margin-bottom: 20px;
+	border: 1px dotted #FFF;
+}
+#geral #conteudo #boxInternoANGLO #curso #matricula {
+	float: left;
+	margin-top: 40px;
+	width: 570px;
+}
+#geral #conteudo #boxInternoANGLO #curso #excel {
+	float: left;
+	height: 750px;
+	width: 595px;
+}
+#geral #conteudo #boxInternoANGLOEx {
+	float: none;
+	height: 1300px;
+	width: 900px;
+	margin-right: auto;
+	margin-left: auto;
+}
+#geral #conteudo #boxInternoExcel {
+	float: none;
+	height: 1300px;
+	width: 900px;
+	margin-right: auto;
+	margin-left: auto;
+	margin-top: 100px;
+}
+#geral #conteudo #boxInternoANGLO #curso #windows {
+	float: left;
+	height: 820px;
+	width: 550px;
+	margin-left: 20px;
+	margin-right: 10px;
+}
+#geral #conteudo #boxInternoANGLO #curso #adm {
+	float: left;
+	height: 670px;
+	width: 595px;
+}
+#geral #conteudo #boxInternoANGLO #curso #wb {
+	float: left;
+	height: 600px;
+	width: 595px;
+	margin-bottom: 20px;
+}
+#geral #conteudo #boxInternoANGLO #curso #ingles {
+	float: left;
+	height: 380px;
+	width: 590px;
+	margin-top: 30px;
+	margin-bottom: 30px;
+}
+#geral #conteudo #boxInternoANGLO #curso #espanhol {
+	float: left;
+	height: 250px;
+	width: 595px;
+}
+#geral #conteudo #boxInternoANGLO #curso #autoCad {
+	float: left;
+	height: 300px;
+	width: 595px;
+}
+#geral #conteudo #boxInternoANGLO #curso #credito {
+	float: left;
+	height: 350px;
+	width: 595px;
+}
+#geral #conteudo #boxInternoANGLO #curso #contas {
+	float: left;
+	height: 350px;
+	width: 595px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box1 #cursoDe {
+	float: left;
+	height: 20px;
+	width: 110px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	color: #FFFFFF;
+	margin-top: 15px;
+	margin-left: 90px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box1 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 40px;
+	color: #FFFFFF;
+	float: left;
+	height: 40px;
+	width: 110px;
+	margin-top: 15px;
+	margin-left: 100px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box1 #CursoDesc {
+	float: left;
+	height: 90px;
+	width: 215px;
+	margin-top: 15px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFFFFF;
+	margin-left: 15px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box2 #cursoDe {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	color: #FFFFFF;
+	float: left;
+	height: 20px;
+	width: 110px;
+	margin-top: 22px;
+	margin-left: 115px;
+	font-weight: bold;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box2 #CursoTitulo {
+	font-size: 35px;
+	font-weight: normal;
+	color: #FFFFFF;
+	float: left;
+	height: 45px;
+	width: 135px;
+	margin-top: 15px;
+	margin-left: 90px;
+	padding-left: 10px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box2 #CursoDesc {
+	float: left;
+	height: 80px;
+	width: 210px;
+	margin-top: 22px;
+	margin-left: 20px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #00A651;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box3 #cursoDe {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	font-weight: bold;
+	color: #FFFFFF;
+	text-decoration: none;
+	height: 20px;
+	width: 110px;
+	margin-top: 22px;
+	margin-left: 115px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box3 #CursoTitulo {
+	font-size: 30px;
+	font-weight: normal;
+	color: #FFFFFF;
+	text-decoration: none;
+	height: 35px;
+	width: 135px;
+	float: left;
+	margin-left: 100px;
+	margin-top: 15px;
+	padding-left: 10px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box3 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #00A651;
+	text-decoration: none;
+	float: left;
+	width: 220px;
+	height: 80px;
+	margin-left: 30px;
+	margin-top: 18px;
+	padding-top: 15px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #box3 #extendtitle {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	font-weight: bold;
+	color: #00A651;
+	float: left;
+	width: 215px;
+	height: 40px;
+	margin-left: 30px;
+	margin-top: 10px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox1 #cursoDe {
+	float: left;
+	height: 20px;
+	width: 110px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	font-weight: normal;
+	color: #00A651;
+	margin-top: 15px;
+	margin-left: 140px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox1 #CursoTitulo {
+	font-size: 23px;
+	font-weight: normal;
+	color: #ffffff;
+	float: left;
+	height: 30px;
+	width: 100px;
+	margin-top: 35px;
+	margin-left: 130px;
+	padding-left: 10px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox1 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #00A651;
+	text-decoration: none;
+	float: left;
+	width: 210px;
+	height: 58px;
+	margin-top: 43px;
+	margin-left: 30px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox2 #CursoTitulo {
+	float: left;
+	height: 30px;
+	width: 120px;
+	font-size: 23px;
+	font-weight: normal;
+	color: #FFFFFF;
+	margin-top: 35px;
+	margin-left: 105px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox2 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	text-decoration: none;
+	float: left;
+	height: 60px;
+	width: 200px;
+	margin-left: 25px;
+	margin-top: 35px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox3 #CursoTitulo {
+	float: left;
+	height: 30px;
+	width: 130px;
+	font-size: 25px;
+	color: #FFFFFF;
+	text-decoration: none;
+	margin-top: 32px;
+	margin-left: 95px;
+	padding-left: 20px;
+	font-weight: bold;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox3 #CursoDesc {
+	float: left;
+	height: 60px;
+	width: 210px;
+	margin-top: 30px;
+	margin-left: 25px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	text-decoration: none;
+	font-weight: normal;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox4 #CursoTitulo {
+	font-size: 25px;
+	font-weight: normal;
+	color: #FFFFFF;
+	text-decoration: none;
+	height: 55px;
+	width: 130px;
+	float: left;
+	margin-top: 22px;
+	margin-left: 110px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox4 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #00A651;
+	text-decoration: none;
+	float: left;
+	height: 60px;
+	width: 210px;
+	margin-top: 20px;
+	margin-left: 25px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox5 #CursoTitulo {
+	font-size: 25px;
+	font-weight: normal;
+	color: #FFFFFF;
+	text-decoration: none;
+	float: left;
+	height: 30px;
+	width: 120px;
+	margin-top: 35px;
+	margin-left: 110px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox5 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #00A651;
+	text-decoration: none;
+	float: left;
+	height: 70px;
+	width: 200px;
+	margin-top: 28px;
+	margin-left: 35px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox6 #CursoTitulo {
+	font-size: 25px;
+	color: #FFFFFF;
+	text-decoration: none;
+	height: 30px;
+	width: 155px;
+	float: left;
+	margin-top: 35px;
+	margin-left: 65px;
+	font-weight: normal;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #Menorbox6 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #FFFFFF;
+	text-decoration: none;
+	float: left;
+	height: 60px;
+	width: 200px;
+	margin-top: 28px;
+	margin-left: 30px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox9 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 25px;
+	font-weight: normal;
+	color: #00A651;
+	float: left;
+	height: 55px;
+	width: 140px;
+	margin-left: 80px;
+	margin-top: 38px;
+	padding-left: 10px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox9 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #FFF;
+	float: left;
+	height: 70px;
+	width: 210px;
+	margin-left: 20px;
+	margin-top: 10px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox10 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 30px;
+	color: #00A651;
+	float: left;
+	height: 30px;
+	width: 120px;
+	margin-top: 30px;
+	margin-left: 115px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox10 #CursoDesc {
+	float: left;
+	height: 70px;
+	width: 200px;
+	margin-top: 30px;
+	margin-left: 25px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #FFF;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox13 #CursoTitulo {
+	height: 30px;
+	width: 140px;
+	float: left;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 30px;
+	font-weight: normal;
+	color: #F00;
+	margin-top: 30px;
+	margin-left: 90px;
+	padding-left: 10px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox13 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #FFF;
+	float: left;
+	width: 220px;
+	height: 70px;
+	margin-left: 20px;
+	margin-top: 25px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox8 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 23px;
+	font-weight: normal;
+	color: #F00;
+	height: 60px;
+	width: 140px;
+	margin-top: 25px;
+	margin-left: 70px;
+	float: left;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #Menorbox8 #CursoDesc {
+	height: 70px;
+	width: 210px;
+	float: left;
+	margin-left: 20px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+	margin-top: 10px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro1 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/bgoffice2.jpg);
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro2 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/bgingles2.jpg);
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro3 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/bgingleskids.png);
+	margin-right: 75px;
+	margin-left: 75px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro4 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/spain.jpg);
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro5 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	margin-right: 75px;
+	margin-left: 75px;
+	background-image: url(img/webDesignbg.jpg);
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro6 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/windows.7.jpg);
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro7 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/publico.jpg);
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro8 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	margin-right: 75px;
+	margin-left: 75px;
+	background-image: url(img/bghardware.jpg);
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro9 {
+	float: left;
+	height: 166px;
+	width: 250px;
+	background-image: url(img/admistracao.png);
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro1 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 30px;
+	color: #EC2327;
+	height: 30px;
+	width: 80px;
+	float: left;
+	margin-top: 40px;
+	margin-left: 130px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro1 #CursoDesc {
+	float: left;
+	height: 60px;
+	width: 210px;
+	margin-top: 20px;
+	margin-left: 15px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro2 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 30px;
+	height: 30px;
+	width: 90px;
+	float: left;
+	margin-top: 30px;
+	margin-left: 120px;
+	padding-left: 20px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro2 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+	float: left;
+	height: 60px;
+	width: 210px;
+	margin-top: 45px;
+	margin-left: 25px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro3 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 30px;
+	color: #EC2327;
+	float: left;
+	height: 35px;
+	width: 150px;
+	margin-top: 35px;
+	margin-left: 80px;
+	padding-left: 10px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro3 #CursoDesc {
+	float: left;
+	height: 60px;
+	width: 210px;
+	margin-top: 35px;
+	margin-left: 25px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro4 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 30px;
+	font-weight: normal;
+	color: #EC2327;
+	float: left;
+	height: 35px;
+	width: 130px;
+	margin-top: 33px;
+	margin-left: 102px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro4 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #EC2327;
+	float: left;
+	height: 50px;
+	width: 215px;
+	margin-top: 35px;
+	margin-left: 20px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro5 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 25px;
+	font-weight: normal;
+	color: #EC2327;
+	float: left;
+	height: 60px;
+	width: 135px;
+	margin-top: 35px;
+	margin-left: 65px;
+	padding-top: 5px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro5 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+	float: left;
+	height: 50px;
+	width: 210px;
+	margin-top: 5px;
+	margin-left: 20px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro6 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 25px;
+	color: #EC2327;
+	height: 30px;
+	width: 135px;
+	float: left;
+	margin-top: 40px;
+	margin-left: 110px;
+	padding-left: 3px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro6 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+	float: left;
+	height: 60px;
+	width: 210px;
+	margin-top: 25px;
+	margin-left: 25px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro8 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 30px;
+	color: #EC2327;
+	float: left;
+	height: 30px;
+	width: 135px;
+	margin-top: 40px;
+	margin-left: 90px;
+	padding-left: 10px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #pro8 #extendtitle {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	font-weight: normal;
+	color: #EC2327;
+	float: left;
+	height: 35px;
+	width: 210px;
+	margin-top: 30px;
+	margin-left: 25px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro8 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #EC2327;
+	float: left;
+	height: 45px;
+	width: 210px;
+	margin-left: 25px;
+	margin-top: 25px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #pro9 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 20px;
+	font-weight: normal;
+	color: #EC2327;
+	height: 50px;
+	width: 150px;
+	float: left;
+	margin-top: 25px;
+	margin-left: 90px;
+}
+#geral #conteudo #boxInterno #destaqueConteudo #destaqueConteudo2 #pro9 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #EC2327;
+	float: left;
+	height: 70px;
+	width: 210px;
+	margin-top: 15px;
+	margin-left: 25px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro7 #CursoTitulo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 25px;
+	font-weight: normal;
+	color: #EC2327;
+	width: 130px;
+	float: left;
+	height: 60px;
+	margin-top: 35px;
+	margin-left: 115px;
+}
+#geral #conteudo #boxInternotec #destaqueConteudo #destaqueConteudo2 #pro7 #CursoDesc {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: normal;
+	color: #EC2327;
+	text-decoration: none;
+	width: 220px;
+	float: left;
+	height: 50px;
+	margin-top: 20px;
+	margin-left: 20px;
+}
+#geral #conteudo #boxInternoANGLO #formulario #campos #form1 p #nome {
+	float: left;
+	height: 22px;
+	width: 250px;
+}
+#geral #conteudo #boxInternoANGLO #formulario #campos #form1 .textoCurso {
+	float: left;
+	height: 25px;
+	width: 250px;
+}
+#geral #conteudo #boxInternoANGLO #formulario #campos #form1 p #tel {
+	float: left;
+	height: 22px;
+	width: 150px;
+}
+#geral #conteudo #boxInternoANGLO #formulario #campos #form1 p #msg {
+	float: left;
+	height: 180px;
+	width: 400px;
+}
+#geral #conteudo #boxInternoANGLO #curso {
+	float: left;
+	height: auto;
+	width: 600px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	margin-right: 10px;
+	margin-bottom: 10px;
+}
+#geral #conteudo #boxInternoAnbima #curso {
+	float: left;
+	height: 230px;
+	width: 595px;
+}
+#geral #conteudo #boxInternoAnbima #curso #cpa {
+	float: left;
+	height: 60px;
+	width: 598px;
+}
+#geral #conteudo #boxInternoAuto {
+	float: none;
+	height: 1350px;
+	width: 900px;
+	margin-right: auto;
+	margin-left: auto;
+	margin-top: 100px;
+}
+#geral #conteudo #boxInternoAuto #AutoTxt {
+	float: left;
+	height: 1300px;
+	width: 575px;
+	margin-bottom: 25px;
+}
+#geral #conteudo #boxInternoAuto #AutoTxt #AutoCurso #AutoLogo {
+	float: left;
+	height: 80px;
+	width: 100px;
+	margin-right: 20px;
+}
+#geral #conteudo #boxInternoAuto #AutoTxt #AutoCurso {
+	float: left;
+	height: 230px;
+	width: 575px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+}
+#geral #conteudo #boxInternoAuto #AutoTxt #AutoConteudo {
+	float: left;
+	height: 1000px;
+	width: 570px;
+	margin-top: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	padding-top: 40px;
+	margin-bottom: 40px;
+}
+#geral #conteudo #boxInternoAuto #AutoTxt #matricula {
+	float: left;
+	height: 50px;
+	width: 590px;
+	background-color: #036;
+}
+#geral #conteudo #boxInternoAuto #cursostec {
+	float: left;
+	height: 400px;
+	width: 300px;
+	margin-left: 10px;
+}
+#geral #conteudo #boxInternoAuto #cursostec #caixaGeral #cursoLogo {
+	float: left;
+	height: 100px;
+	width: 90px;
+}
+#geral #conteudo #boxInternoAuto #cursostec #caixaGeral {
+	float: left;
+	height: 120px;
+	width: 300px;
+	margin-bottom: 15px;
+}
+#geral #conteudo #boxInternoAuto #cursostec #caixaGeral #cursodesc {
+	float: left;
+	height: 100px;
+	width: 200px;
+	margin-left: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+}
+#geral #conteudo #boxInternoAnbima #cursoAnb {
+	float: left;
+	height: 1000px;
+	width: 590px;
+}
+#geral #conteudo #boxInternoAnbima #cursoAnb {
+	float: left;
+	height: 1000px;
+	width: 590px;
+}
+#geral #conteudo #boxInternoAnbima #cursoAnb #logoAnb {
+	float: left;
+	height: 110px;
+	width: 100px;
+}
+#geral #conteudo #AnbimaGeral {
+	float: none;
+	height: 1750px;
+	width: 900px;
+	margin-top: 100px;
+	margin-right: auto;
+	margin-left: auto;
+}
+#geral #conteudo #AnbimaGeral #AnbimaTxt {
+	float: left;
+	height: 1700px;
+	width: 590px;
+}
+#geral #conteudo #AnbimaGeral #cursostec {
+	float: left;
+	height: 400px;
+	width: 300px;
+	margin-left: 10px;
+}
+#geral #conteudo #AnbimaGeral #cursostec #caixaGeral {
+	float: left;
+	height: 120px;
+	width: 300px;
+	margin-bottom: 15px;
+}
+#geral #conteudo #AnbimaGeral #cursostec #caixaGeral #cursoLogo {
+	float: left;
+	height: 100px;
+	width: 90px;
+}
+#geral #conteudo #AnbimaGeral #cursostec #caixaGeral #cursodesc {
+	float: left;
+	height: 100px;
+	width: 200px;
+	margin-left: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+}
+#geral #conteudo #AnbimaGeral #AnbimaTxt #AnbimaCurso {
+	float: left;
+	height: 90px;
+	width: 500px;
+}
+#geral #conteudo #AnbimaGeral #AnbimaTxt #AnbimaCurso #AnbimaLogo {
+	float: left;
+	height: 90px;
+	width: 100px;
+	margin-right: 15px;
+}
+#geral #conteudo #AnbimaGeral #AnbimaTxt #AnbimaConteudo {
+	float: left;
+	height: 1350px;
+	width: 590px;
+	margin-top: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+}
+#geral #conteudo #AnbimaGeral #AnbimaTxt #cpa {
+	float: left;
+	height: 163px;
+	width: 575px;
+	border: 1px dotted #FFF;
+	text-align: center;
+	background-image: url(img/anbima-pag.jpg);
+	margin-top: 25px;
+	background-repeat: no-repeat;
+}
+#geral #conteudo #AnbimaGeral #AnbimaTxt #matricula {
+	background-color: #036;
+	float: left;
+	height: 50px;
+	width: 585px;
+	margin-top: 100px;
+}
+#geral #conteudo #AnbimaGeral #AnbimaTxt #professor {
+	float: left;
+	height: 130px;
+	width: 590px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+}
+#geral #conteudo #AnbimaGeral #AnbimaTxt #professor #nomeProf {
+	float: left;
+	height: 30px;
+	width: 590px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 20px;
+	color: #FFF;
+	margin-bottom: 10px;
+}
+#geral #conteudo #AnbimaGeral #professor {
+	float: left;
+	height: 250px;
+	width: 300px;
+	margin-left: 0px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	margin-bottom: 15px;
+}
+#geral #conteudo #AnbimaGeral #professor #nomeProf {
+	float: left;
+	height: 25px;
+	width: 250px;
+	font-family: Arial, Helvetica, sans-serif;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	border-bottom-width: 1px;
+	border-bottom-style: dotted;
+	margin-left: 20px;
+}
+#geral #conteudo #AnbimaGeral #bacen {
+	float: left;
+	height: 250px;
+	width: 290px;
+	margin-left: 20px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+	margin-bottom: 10px;
+}
+#geral #conteudo #boxInternoANGLO {
+	float: none;
+	height: 1920px;
+	width: 900px;
+	margin-right: auto;
+	margin-left: auto;
+	margin-top: 100px;
+	margin-bottom: 10px;
+}
+#geral #conteudo #CrediGeral {
+	float: none;
+	height: 1100px;
+	width: 900px;
+	margin-right: auto;
+	margin-left: auto;
+	margin-top: 100px;
+}
+#geral #conteudo #CrediGeral #CrediTxt {
+	float: left;
+	height: 500px;
+	width: 590px;
+}
+#geral #conteudo #CrediGeral #cursostec {
+	float: left;
+	height: 400px;
+	width: 300px;
+	margin-left: 10px;
+}
+#geral #conteudo #CrediGeral #CrediTxt #crediCurso #crediLogo {
+	float: left;
+	height: 110px;
+	width: 100px;
+}
+#geral #conteudo #CrediGeral #CrediTxt #crediCurso {
+	float: left;
+	height: 120px;
+	width: 590px;
+}
+#geral #conteudo #CrediGeral #CrediTxt #crediConteudo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+	float: left;
+	height: 650px;
+	width: 590px;
+	margin-top: 10px;
+	padding-top: 35px;
+	margin-bottom: 45px;
+}
+#geral #conteudo #CrediGeral #CrediTxt #matricula {
+	background-color: #036;
+	float: left;
+	height: 50px;
+	width: 590px;
+	margin-top: 50px;
+}
+#geral #conteudo #CrediGeral #cursostec #caixaGeral #cursoLogo {
+	float: left;
+	height: 100px;
+	width: 90px;
+}
+#geral #conteudo #CrediGeral #cursostec #caixaGeral {
+	float: left;
+	height: 120px;
+	width: 300px;
+	margin-bottom: 15px;
+}
+#geral #conteudo #CrediGeral #cursostec #caixaGeral #cursodesc {
+	float: left;
+	height: 100px;
+	width: 200px;
+	margin-left: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+}
+/*********************************************************************/
+#geral #rodape #rodapeInfo {
+	float: none;
+	height: 150px;
+	width: 900px;
+	margin-right: auto;
+	margin-left: auto;
+}
+/*********************************************************************/
+#geral #conteudo #manuGeral {
+	float: none;
+	height: 1730px;
+	width: 900px;
+	margin-top: 100px;
+	margin-right: auto;
+	margin-left: auto;
+}
+#geral #conteudo #manuGeral #manuTXT {
+	float: left;
+	height: 1300px;
+	width: 580px;
+}
+#geral #conteudo #manuGeral #manuTXT #manuCurso {
+	float: left;
+	height: 200px;
+	width: 590px;
+}
+#geral #conteudo #manuGeral #manuTXT #manuCurso #manuLogo {
+	float: left;
+	height: 90px;
+	width: 100px;
+	margin-right: 10px;
+}
+#geral #conteudo #manuGeral #manuTXT #manuConteudo {
+	float: left;
+	height: 1500px;
+	width: 580px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #4386C6;
+}
+#geral #conteudo #manuGeral #cursostec {
+	float: left;
+	height: 400px;
+	width: 300px;
+	margin-left: 10px;
+}
+#geral #conteudo #manuGeral #cursostec #caixaGeral {
+	float: left;
+	height: 120px;
+	width: 300px;
+}
+#geral #conteudo #manuGeral #cursostec #caixaGeral #cursodesc {
+	float: left;
+	height: 100px;
+	width: 200px;
+	margin-left: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+}
+#geral #conteudo #manuGeral #cursostec #caixaGeral #cursoLogo {
+	float: left;
+	height: 100px;
+	width: 90px;
+}
+#geral #conteudo #manuGeral #objetivos {
+	float: left;
+	height: 600px;
+	width: 300px;
+	margin-left: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+}
+#geral #conteudo #boxInterno #redesSociais {
+	height: 60px;
+	width: 900px;
+	margin-top: 10px;
+	float: left;
+}
+#geral #conteudo #boxInterno #redesSociaisCombo {
+	float: left;
+	height: 650px;
+	width: 850px;
+	text-align: center;
+	margin-right: 25px;
+	margin-left: 25px;
+}
+#geral #conteudo #boxInternoang #redesSociais {
+	float: left;
+	height: 500px;
+	width: 900px;
+	text-align: center;
+	margin-top: 10px;
+}
+#geral #conteudo #redesSociais {
+	float: none;
+	height: 80px;
+	width: 900px;
+	text-align: center;
+	margin-top: 10px;
+	margin-left:auto;
+	margin-right:auto;
+	margin-bottom: 10px;
+}
+#geral #conteudo #boxInterno #destaquePromocao #destaqueConteudo #comboInfo {
+	float: left;
+	height: 735px;
+	width: 520px;
+	margin-top: 5px;
+	text-align: left;
+	margin-left: 2px;
+}
+#geral #conteudo #boxInterno #destaquePromocao #destaqueConteudo #mais {
+	float: left;
+	height: 166px;
+	width: 166px;
+	margin-left: 60px;
+	margin-top: 160px;
+	margin-right: 60px;
+}
+#geral #conteudo #boxInterno #destaquePromocao #destaqueConteudo #combo {
+	float: left;
+	height: 400px;
+	width: 200px;
+	background-image: url(img/combo_fundo.png);
+	text-align: center;
+}
+#geral #conteudo #boxInterno #destaquePromocao #destaqueConteudo #comboInfo #combotxt {
+	float: left;
+	height: 80px;
+	width: 200px;
+	margin-top: 120px;
+	margin-left: 30px;
+}
+#geral #conteudo #boxInterno #destaquePromocao #destaqueConteudo #combo #comboOutros {
+	float: left;
+	height: 320px;
+	width: 220px;
+	margin-top: 30px;
+	margin-bottom: 30px;
+}
+#geral #conteudo #boxInterno #maioresInfo {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #4386C6;
+	float: left;
+	height: 25px;
+	width: 800px;
+	margin-top: 30px;
+	margin-bottom: 20px;
+	text-align: center;
+	border-top-width: 1px;
+	border-top-style: dotted;
+	border-top-color: #FFF;
+	border-right-color: #FFF;
+	border-bottom-color: #FFF;
+	border-left-color: #FFF;
+	padding-top: 20px;
+	margin-left: 60px;
+	margin-right: 20px;
+}
+#geral #conteudo #boxInternoANGLO #outrosCursos {
+	float: left;
+	height: auto;
+	width: 240px;
+}
+#geral #conteudo #boxInternoANGLO #outrosCursos #face {
+	float: left;
+	height: 600px;
+	width: 260px;
+	margin-left: 0px;
+}
+#geral #conteudo #CrediGeral #outrosCursos {
+	float: left;
+	height: auto;
+	width: 300px;
+}
+#geral #conteudo #CrediGeral #outrosCursos #boxCurso {
+	float: left;
+	height: auto;
+	width: 280px;
+	margin-left: 20px;
+	margin-bottom: 15px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+}
+#geral #conteudo #CrediGeral #outrosCursos #face {
+	float: left;
+	height: 590px;
+	width: 280px;
+	margin-left: 20px;
+}
+#geral #conteudo #AnbimaGeral #outrosCursos {
+	float: left;
+	height: auto;
+	width: 300px;
+	margin-left: 10px;
+}
+#geral #conteudo #AnbimaGeral #outrosCursos #boxCurso {
+	float: left;
+	height: auto;
+	width: 280px;
+	margin-left: 20px;
+	margin-bottom: 15px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+}
+#geral #conteudo #AnbimaGeral #outrosCursos #face {
+	float: left;
+	height: 590px;
+	width: 280px;
+	margin-left: 10px;
+}
+#geral #conteudo #boxInternoAuto #outrosCursos {
+	float: left;
+	height: auto;
+	width: 300px;
+}
+#geral #conteudo #boxInternoAuto #outrosCursos #boxCurso {
+	float: left;
+	height: auto;
+	width: 280px;
+	margin-left: 20px;
+	margin-bottom: 15px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	background-image: url(../../../Users/STUDIO/Desktop/ANGLOSCHOOL%20NOVO/img/CAIXA-MAIS-CURSOS.png);
+	background-repeat: repeat-x;
+}
+#geral #conteudo #boxInternoAuto #outrosCursos #face {
+	float: left;
+	height: 590px;
+	width: 280px;
+	margin-left: 20px;
+}
+#geral #conteudo #manuGeral #outrosCursos {
+	float: left;
+	height: auto;
+	width: 300px;
+}
+#geral #conteudo #manuGeral #outrosCursos #boxCurso {
+	float: left;
+	height: auto;
+	width: 280px;
+	margin-left: 20px;
+	margin-bottom: 15px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFF;
+}
+#geral #conteudo #manuGeral #outrosCursos #face {
+	float: left;
+	height: 590px;
+	width: 280px;
+	margin-left: 20px;
+}
+#geral #conteudo #boxInterno #comboKids {
+	float: left;
+	height: 230px;
+	width: 900px;
+	margin-top: 30px;
+}
+#geral #conteudo #boxInterno #comboKids #infokids {
+	background-image: url(img/spain21.png);
+	float: left;
+	height: 230px;
+	width: 250px;
+	margin-left: 60px;
+	background-repeat: no-repeat;
+}
+#geral #conteudo #boxInterno #comboKids #maiskids {
+	float: left;
+	height: 166px;
+	width: 166px;
+	margin-right: 60px;
+	margin-left: 60px;
+	margin-top: 50px;
+}
+#geral #conteudo #boxInterno #comboKids #ingleskids {
+	background-image: url(img/bgingleskids.png);
+	float: left;
+	height: 230px;
+	width: 250px;
+	background-repeat: no-repeat;
+}
+#geral #conteudo #boxInterno #comboKids #infokids #infotxt {
+	float: left;
+	height: 35px;
+	width: 140px;
+	margin-top: 35px;
+	margin-left: 100px;
+}
+#geral #conteudo #boxInterno #comboKids #ingleskids #comboIng {
+	float: left;
+	height: 40px;
+	width: 145px;
+	margin-top: 40px;
+	margin-left: 80px;
+}
+#geral #conteudo #boxInternoANGLO #outrosCursos #face #fb-root {
+	float: left;
+	height: 590px;
+	width: 280px;
+}
+#geral #conteudo #boxInternoANGLO #curso #empregos {
+	float: left;
+	height: 130px;
+	width: 180px;
+	background-image: url(img/empregos-fundo.png);
+	text-align: center;
+	margin-right: 5px;
+	margin-left: 10px;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+.empregos {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 92px;
+	font-weight: normal;
+	color: #FFF;
+	margin-top: 5px;
+}
+.salario {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	font-weight: bold;
+	color: #FFC;
+}
+.linkGeral {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #3FF;
+	text-decoration: underline;
+}
+.titulos-studio {
+	font-size: 23px;
+	font-weight: bold;
+	color: #FFF;
+}
+#geral {
+	height: auto;
+	width: auto;
+	margin-right: auto;
+	margin-left: auto;
+}
+#geral #conteudo #boxInterno #viste {
+}
+.cor-copa {
+	color: #060;
+	text-decoration: none;
+}
+.cor-amarela {
+	color: #00C;
+}
+.cor-preta {
+	color: #000;
+}
+#geral #conteudo #id {
+	float: none;
+	height: 302px;
+	width: 302px;
+}
+#geral #conteudo #boxInterno iframe {
+	float: right;
+}
+#geral #conteudo #boxInterno iframe {
+	float: right;
+}
+#geral #conteudo #boxInterno iframe {
+	margin-bottom: 30px;
+	height: 300px;
+	width: 300px;
+}
+#geral #conteudo #boxInterno #viste iframe {
+	float: left;
+}
+#geral #conteudo #boxInterno #viste iframe {
+	float: right;
+}
+#geral #conteudo #boxInterno #viste iframe {
+	float: left;
+}
+#geral #conteudo #boxInterno #viste iframe {
+	float: right;
+}
+#geral #conteudo #boxInterno #viste iframe {
+}
+.texto-msn {
+	color: #999;
+	text-decoration: none;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+}
+#geral #conteudo #boxInterno #viste .texto-msn {
+	text-align: right;
+}
+.texto-email {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	color: #39F;
+	text-decoration: none;
+}
+#geral #conteudo #boxInternoANGLO #curso #matricula2 {
+	background-color: #036;
+	height: 50px;
+}
+#geral #conteudo #boxInterno .fb-like-box #matricula {
+	float: left;
+	width: 100%;
+	background-color: #006;
+	height: 200px;
+}
+#geral #conteudo #boxInterno #fb-root {
+	float: left;
+}
+#geral #conteudo #boxInterno #viste #msn {
+	float: left;
+	height: 400px;
+	width: 450px;
+	margin-top: 5px;
+	margin-right: 10px;
+	margin-bottom: 5px;
+	margin-left: 10px;
+	text-align: center;
+	vertical-align: middle;
+	list-style-type: none;
+}
+#geral #conteudo #boxInterno #msn {
+	height: auto;
+	width: 100%;
+}
+#geral #conteudo #boxInterno #viste #fb-root .fb-like-box {
+	float: left;
+	width: 320px;
+	height: 435px;
+}
+#geral #conteudo #boxInterno #viste #propag {
+	height: 200px;
+	width: 900px;
+	float: left;
+}
+#geral #conteudo #boxInterno #viste #propag #titulopropg {
+	float: left;
+	height: 50px;
+	width: 900px;
+	margin-right: auto;
+	margin-left: auto;
+	text-align: left;
+	background-color: #333;
+}
+#geral #conteudo #boxInterno #viste #propag #boxpropg {
+	float: left;
+	height: 200px;
+	width: 850px;
+	text-align: left;
+}
+.text-cinzaa {
+	color: #FFF;
+	text-decoration: none;
+	font-size: 24px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	text-align: left;
+}
+#geral #conteudo #boxInterno #redesSociaisCombo .cursosDestaque .fb-like-box {
+	width: 292px;
+	float: left;
+	margin-left: 270px;
+	background-color: #FFF;
+	height: 550px;
+}
+#geral #conteudo #boxInterno #redesSociaisCombo .fb-like-box {
+	margin: auto;
+	float: left;
+	height: 450px;
+	width: 292px;
+}
+#geral #conteudo #boxInternoANGLO #face {
+	float: left;
+	height: 550px;
+	width: 292px;
+	margin-left: 370px;
+	background-color: #FFF;
+}
+#geral #conteudo #boxInternoANGLO #face #fb-root {
+}
+#geral #conteudo #boxInternoANGLO #facebook {
+	width: 240px;
+	float: left;
+	height: 550px;
+}
+#geral #conteudo #boxInternoANGLO #facebook #fb-root {
+	float: left;
+	width: 240px;
+	height: 550px;
+}
+#geral #conteudo #boxInternoANGLO #facebook #fb-root .fb-like-box {
+	float: left;
+	height: 550px;
+	width: 240px;
+}
+.text-subtitul-est {
+	font-size: 36px;
+	font-weight: bold;
+	color: #CF0;
+	font-family: Arial, Helvetica, sans-serif;
+	text-decoration: none;
+}
+#geral #conteudo #boxInterno #fiml {
+	float: left;
+	height: 60px;
+	width: 100%;
+	background-image: url(img/index_c.jpg);
+}
+#geral #conteudo #boxInterno #destaquePromocao #facebook {
+	float: left;
+	height: 550px;
+	width: 300px;
+	margin-left: 60px;
+	margin-top: 25px;
+}
+#geral #conteudo #boxInternoang #conteudoAnglo #anglo #descricao a #texto {
+	float: left;
+	height: 65px;
+	width: 340px;
+	margin-right: 10px;
+	margin-left: 10px;
+	padding-right: 10px;
+	padding-left: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 18px;
+	font-weight: bold;
+	color: #FFF;
+	text-decoration: none;
+}
+#geral #conteudo #boxInternoang #conteudoAnglo #anglo #descricao a #texto543 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 18px;
+	font-weight: bold;
+	text-decoration: none;
+	color: #FFF;
+	float: left;
+	width: 340px;
+	height: 50px;
+	padding-right: 20px;
+	padding-left: 20px;
+	padding-top: 10px;
+	margin-top: 1px;
+}
+#geral #conteudo #boxInternoang #conteudoAnglo #anglo #descricao #text-descricao {
+	color: #FFF;
+	height: 455px;
+	width: 350px;
+	float: left;
+	padding: 15px;
+	text-decoration: none;
+}
+.TITULO-BRANCO {
+	font-weight: bold;
+	color: #FFF;
+	text-decoration: none;
+}
+#geral #cabecalho #topo #menu2 ul ol {
+	color: #03C;
+	float: left;
+	width: 450px;
+	margin-top: 05px;
+	background-color: #FFF;
+}
+#geral #cabecalho #topo #menu2 ul #donwload {
+	background-color: #FFF;
+	float: left;
+	height: 30px;
+	width: 290px;
+	margin-top: 10px;
+	color: #333;
+	padding-right: 10px;
+	padding-left: 30px;
+	font-family: "Arial Black", Gadget, sans-serif;
+	font-size: 12px;
+	text-decoration: none;
+	padding-top: 10px;
+	background-image: url(img/logo%20android.png);
+	background-repeat: no-repeat;
+	padding-bottom: 5px;
+	font-weight: normal;
+}

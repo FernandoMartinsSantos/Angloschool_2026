@@ -1,0 +1,15 @@
+
+.cor1, .cor2{ padding:8px; 
+}
+
+.cor1 {background-color:#ccc;
+		height: 300px;
+}
+	
+.cor2 {background-color: yellow;
+}
+
+.menu{
+	font-size: 15px;
+	color: orange;
+}

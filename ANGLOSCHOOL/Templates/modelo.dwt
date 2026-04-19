@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>Angloschool Osasco - Sua melhor opção!</title>
+<!-- TemplateEndEditable -->
+<link href="../estilos.css" rel="stylesheet" type="text/css" media="screen"/>
+ <script type="text/javascript">var _siteRoot='index.html',_root='index.html';</script>
+  <script type="text/javascript" src="../js/jquery.js"></script>
+  <script type="text/javascript" src="../js/scripts.js"></script>
+  <!-- TemplateBeginEditable name="head" -->
+  <!-- TemplateEndEditable -->
+</head>
+
+<body>
+<div id="geral">
+<div id="cabecalho">
+<div id="topo">
+<div id="menu1">
+  <ul>
+    <li><a href="#" class="linkMenu">HOME</a></li>
+    <li><a href="#" class="linkMenu">ANGLOSCHOOL</a></li>
+    <li><a href="#" class="linkMenu">CURSOS TÉCNICOS</a></li>
+  </ul>
+</div>
+<div id="logo"><img src="../img/logo.png" alt="Anglo School" width="162" height="162" /></div>
+<div id="menu2">
+  <ul>
+    <li><a href="#" class="linkMenu">CURSOS PROFISSIONALIZANTES</a></li>
+    <li><a href="#" class="linkMenu">FALE CONOSCO</a></li>
+  </ul>
+</div>
+</div>
+</div>
+<div id="conteudo"><!-- TemplateBeginEditable name="edit" -->
+  <div id="boxInterno">
+    <div id="header">
+      <div class="wrap">
+        <div id="slide-holder">
+          <div id="slide-runner"> <a href=""><img id="slide-img-1" src="../images/admin.jpg" class="slide" alt="" /></a> <a href=""><img id="slide-img-2" src="../images/credito.jpg" class="slide" alt="" /></a> <a href=""><img id="slide-img-3" src="../images/contas.jpg" class="slide" alt="" /></a> <a href=""><img id="slide-img-4" src="../images/autocad.jpg" class="slide" alt="" /></a> <a href=""><img id="slide-img-5" src="../images/win7.jpg" class="slide" alt="" /></a>
+            <div id="slide-controls">
+              <p id="slide-client" class="text"><strong>post: </strong><span></span></p>
+              <p id="slide-desc" class="text"></p>
+              <p id="slide-nav"></p>
+            </div>
+          </div>
+          <!--content featured gallery here -->
+        </div>
+        <script type="text/javascript">
+    if(!window.slider) var slider={};slider.data=[{"id":"slide-img-1","client":"Administração Financeira","desc":"Saiba tudo sobre administração de finanças empresariais e pessoais"},{"id":"slide-img-2","client":"Curso de Crédito e Cobrança","desc":"Aprenda a controlar a receita de sua empresa"},{"id":"slide-img-3","client":"Contas a Pagar, Receber e Tesouraira","desc":"Curso que ensina você a ficar sempre em dia"},{"id":"slide-img-4","client":"Curso de AutoCAD","desc":"Domine as técnicas da ferramenta mais poderosa do mercado de desenhos 2D"},{"id":"slide-img-5","client":"Curso de Windows 7","desc":"Aprenda tudo sobre o sistema operacional mais utilizado do mundo"}];
+   </script>
+      </div>
+    </div>
+    <div id="destaque">
+      <p><img src="../img/triangulo.png" width="10" height="10" alt="Triangulo Anglo" /> <span class="cursosDestaque">Conheça os cursos que estão em destaque na Angloschool</span></p>
+      <p class="linkMenu">Aqui você tem opções de escolher o melhor curso, para ingressar no mercado de trabalho</p>
+    </div>
+    <div id="destaqueConteudo">
+      <div id="box1">
+        <p class="Cursode">Curso de</p>
+        <p class="office">Office</p>
+        <p>&nbsp;</p>
+        <p class="textoCurso">O pacote da empresarial mais usado <br />
+          do mundo. Comece já e alavanque<br />
+          seus conhecimentos.<br />
+          Aprenda neste curso:</p>
+        <p class="textoCurso">Word, Excel, Power Point e Outlook</p>
+        <p class="textoCurso">&nbsp;</p>
+        <p class="saibaMais">saiba +</p>
+      </div>
+      <div id="box2">
+        <p class="CursodeCAD">Curso de</p>
+        <p>&nbsp;</p>
+        <p class="autoCAD">AutoCAD</p>
+        <p>&nbsp;</p>
+        <p class="textoCurso">Produção de Desenho 2D nas Áreas Elétrica, Instrumentação,Tubulação, Isométricos e Arquitetura.</p>
+        <p class="textoCurso">&nbsp;</p>
+        <p>&nbsp;</p>
+        <p>&nbsp;</p>
+        <p class="saibaMais">saiba +</p>
+      </div>
+      <div id="box3">
+        <p class="CursodeTesouraria">Curso de</p>
+        <p>&nbsp;</p>
+        <p class="Tesouraria">Tesouraria</p>
+        <p>&nbsp;</p>
+        <p class="tesourariaTXT">Aprenda a obter controle sobre suas<br />
+          finanças pessoais e empresariais.<br />
+          Aprenda neste curso sobre:</p>
+        <p class="tesourariaTXT">Contas a pagar, contas a receber e<br />
+          Tesouraria.</p>
+        <p>&nbsp;</p>
+        <p class="saibaMais">saiba +</p>
+      </div>
+      <div id="destaque">
+        <p><img src="../img/triangulo.png" width="10" height="10" alt="Triangulo Anglo" /> <span class="cursosDestaque">Conheça os cursos que estão em destaque na Angloschool</span></p>
+        <p class="linkMenu">Aqui você tem opções de escolher o melhor curso, para ingressar no mercado de trabalho</p>
+      </div>
+      <div id="destaqueConteudo2">
+        <div id="Menorbox1">
+          <p class="CursodeIdiomas">Curso de Idiomas</p>
+          <p>&nbsp;</p>
+          <p class="idiomasTXT">Aprenda na AngloSchool</p>
+          <p class="idiomasTXT"> Inglês e Espanhol</p>
+          <p class="idiomasTXT">&nbsp;</p>
+          <p>&nbsp;</p>
+          <p class="saibaMais">saiba +</p>
+        </div>
+        <div id="Menorbox2">
+          <p class="CursodeRedes">Curso de Redes</p>
+          <p>&nbsp;</p>
+          <p class="RedesTXT">Aprenda na Angloschool<br />
+            a criar e administrar </p>
+          <p class="RedesTXT">Redes residênciais e empresariais </p>
+          <p class="saibaMais">saiba +</p>
+        </div>
+        <div id="Menorbox3">
+          <p class="CursodeHardware">Curso de Hardware</p>
+          <p>&nbsp;</p>
+          <p class="hardwareTXT">Aprenda na Anglo School<br />
+            a criar as técnicas de <br />
+            montagem de computadores </p>
+          <p class="saibaMais">saiba +</p>
+        </div>
+      </div>
+      <div id="destaqueConteudo2">
+        <div id="Menorbox4">
+          <p class="CursodeWindows">Curso de Windows 7</p>
+          <p>&nbsp;</p>
+          <p class="windowsTXT">Aprenda tudo sobre o<br />
+            sistema operacional mais<br />
+            utilizado do mundo</p>
+          <p>&nbsp;</p>
+          <p class="saibaMais">saiba +</p>
+        </div>
+        <div id="Menorbox5">
+          <p class="CursodeWeb">Curso de<br />
+            Web Design</p>
+          <p class="windowsTXT">Aprenda a desenvolver<br />
+            Websites para internet</p>
+          <p>&nbsp;</p>
+          <p class="saibaMais">saiba +</p>
+        </div>
+        <div id="Menorbox6">
+          <p class="Cursodecredito">Curso de<br />
+            Crédito e Cobrança </p>
+          <p class="windowsTXT">Aprenda tudo sobre os<br />
+            diversos tipos de crédito</p>
+          <p>&nbsp;</p>
+          <p class="saibaMais">saiba + </p>
+        </div>
+      </div>
+    </div>
+  </div>
+<!-- TemplateEndEditable -->
+  <div id="rodape">
+ <div id="rodapeInfo">
+   <p class="linkMenu">Visite nossas redes sociais</p>
+   <p><img src="../img/blog.png" width="32" height="32" alt="Blog" /><img src="../img/facebook.png" alt="Facebook" width="32" height="32" class="espacamento" /><img src="../img/orkut.png" width="32" height="32" alt="Orkut" /></p>
+   <p>&nbsp;</p>
+   <p class="linkMenu">Unidade Osasco - R. Imirim, 28 - Jardim Santo Antônio - SP</p>
+   <p class="linkMenu">Unidade Carapicuíba - Estrada Cabeúva, 738 Sala 08 - SP</p>
+ </div>
+ </div>
+</div>
+</div>
+</body>
+</html>

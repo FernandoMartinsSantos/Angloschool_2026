@@ -1,0 +1,6 @@
+div.row>div.span8+div.span4
+
+p.muted+p.text-warning+p.text-error
+
+ul>li{item}*5
+.col md-8

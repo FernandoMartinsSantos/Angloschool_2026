@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /backup
+Disallow: /Flash
+Disallow: /images
+Disallow: /img
+Disallow: /Templates
+Disallow: /scripts
+
+
+allow: /
